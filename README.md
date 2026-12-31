@@ -1,6 +1,6 @@
 # **ManaP0tion** 
 
-- 좋아하는 것과 필요하다고 생각하는 것을 개발합니다.
+- 좋아하는 것과 필요하다고 생각하는 것을 개발하고 있습니다.
 - please contact me at [aer0dev7@gmail.com](mailto:aer0dev7@gmail.com).
 - [Blog](https://ManaP0tion.github.io) · [Velog](https://velog.io/@manapotion)
 
