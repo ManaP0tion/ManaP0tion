@@ -1,36 +1,43 @@
-### Hi there 👋
-#### 좋아하는 것과 필요하다고 생각하는 것을 개발하고 있습니다
+# **ManaP0tion** 
 
-📚 Studying...
-<div align="left">
-	<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-	<img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" />
-	<img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=Csharp&logoColor=white" />
-	<img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
-	<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
- 	<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</div>
+- 좋아하는 것과 필요하다고 생각하는 것을 개발합니다.
+- please contact me at [aer0dev7@gmail.com](mailto:aer0dev7@gmail.com).
+- [Blog](https://ManaP0tion.github.io) · [Velog](https://velog.io/@manapotion)
 
-<table>
-    <tr>
-        <th align="center">
-            Most Languages
-        </th>
-        <th align="center">
-            GitHub Stats
-        </th>
-    </tr>
-    <tr>
-        <td>
-            <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ManaP0tion&layout=compact&langs_count=8&hide=makefile,cmake&theme=dracula&icon_color=3f3fff&title_color=ffffff&bg_color=1f1f1f" alt="Top Langs">
-        </td>
-        <td>
-            <img src="https://github-stats-extended.vercel.app/api?username=ManaP0tion&count_private=true&show_icons=true&rank_icon=github&theme=dracula&icon_color=3f3fff&title_color=ffffff&include_all_commits=true&bg_color=1f1f1f" alt="ManaP0tion's github stats">
-        </td>
-    </tr>
-</table>
+# Projects
+- **[Loop](https://github.com/ManaP0tion/Loop_Backend)** - 공연 동행 구인 플랫폼
+- **[ZZZ Disk Fairy](https://github.com/ManaP0tion/ZZZ_Disk_Fairy)** - 젠레스 존 제로 디스크 세팅 크롬 익스텐션
 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=ManaP0tion)](https://solved.ac/ManaP0tion)
+# Experiences
+- [계명대학교 게임소프트웨어학과](https://gmeng.kmu.ac.kr/) / 2022.03 ~ 2024.02
+- [충북대학교 소프트웨어학과 졸업](https://www.chungbuk.ac.kr) / 2024.03 ~ 2026.02
+- [삼성청년SW·AI아카데미(SSAFY)](https://www.ssafy.com) / 2027.01 ~
 
+# Awards
+- **Loop — SWYP 웹 14기 대상** / 공연 동행 구인 플랫폼
 
+# Stacks
+ 
+### Backend
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+ 
+### Infra
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+ 
+### ETC
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+---
 
+[![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=ManaP0tion)](https://solved.ac/ManaP0tion)
